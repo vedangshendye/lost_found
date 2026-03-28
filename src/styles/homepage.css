@@ -1,0 +1,66 @@
+/* Reset default spacing */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Parent container (Homepage) */
+.homepage {
+  width: 70%;
+  margin: 0 auto;              /* center horizontally */
+  min-height: 100vh;           /* full screen height */
+
+  display: flex;
+  flex-direction: column;      /* vertical layout */
+
+  background-color: #f9fafc;
+}
+
+/* ---------------- Sections ---------------- */
+
+/* Navbar Area */
+.homepage__navbar {
+  height: 70px;
+  flex-shrink: 0;              /* prevents shrinking */
+  border-bottom: 1px solid #e5e7eb;
+
+  display: flex;
+  align-items: center;
+  padding: 0 20px;
+
+  background-color: #ffffff;
+}
+
+/* Hero Section */
+.homepage__hero {
+  min-height: 220px;
+  padding: 40px 20px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: linear-gradient(to right, #eef2ff, #f8fafc);
+}
+
+/* Search Section */
+.homepage__search {
+  height: 90px;
+  padding: 0 20px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background-color: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+/* Main Content Section */
+.homepage__main {
+  flex: 1;                     /* takes remaining space */
+  padding: 30px 20px;
+
+  background-color: #f9fafc;
+}

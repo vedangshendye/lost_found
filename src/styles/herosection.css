@@ -1,0 +1,117 @@
+.hero {
+  width: 100%;
+  padding: 60px 20px 50px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+
+  /* Blue gradient background like screenshot */
+  background: linear-gradient(135deg, #2f4f6f, #3f6a8f);
+  color: white;
+}
+
+/* Heading */
+.hero__title {
+  font-size: 44px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+/* Subtitle */
+.hero__subtitle {
+  font-size: 20px;
+  font-weight: 400;
+  opacity: 0.9;
+  margin-bottom: 28px;
+}
+
+/* Divider Line */
+.hero__divider {
+  width: 60%;
+  height: 1px;
+  background-color: rgba(255, 255, 255, 0.25);
+  margin-bottom: 40px;
+}
+
+/* Buttons Container */
+.hero__actions {
+  display: flex;
+  gap: 28px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+/* Base Button Style */
+.hero__btn {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+
+  padding: 18px 30px;
+  font-size: 20px;
+  font-weight: 600;
+
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+
+  color: white;
+  transition: all 0.25s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+}
+
+/* Lost Item Button (Orange) */
+.hero__btn--lost {
+  background: linear-gradient(to bottom, #ff7a18, #e85d04);
+}
+
+.hero__btn--lost:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.3);
+}
+
+/* Found Item Button (Green) */
+.hero__btn--found {
+  background: linear-gradient(to bottom, #4caf50, #2e7d32);
+}
+
+.hero__btn--found:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.3);
+}
+
+.toast {
+  position: fixed;
+  top: 30px;
+  left: 50%;
+  transform: translateX(-50%);   /* This centers it perfectly */
+
+  background: rgba(20, 20, 20, 0.95); /* dark background */
+  color: #f1f5f9;                     /* light text */
+
+  padding: 16px 28px;
+  border-radius: 12px;
+
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+
+  z-index: 9999; /* stay above hero */
+
+  animation: slideDown 0.35s ease;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -15px);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+}

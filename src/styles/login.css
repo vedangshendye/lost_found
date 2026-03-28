@@ -1,0 +1,105 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f5f7fa;
+  font-size: 17px;
+}
+
+/* This is the wrapper that React renders */
+#root > div {
+  width: 100%;
+}
+
+/* Top "Don't have an account?" text */
+#root > div > div:first-child {
+  text-align: center;
+  margin-top: 50px;
+  font-size: 16px;
+}
+
+/* ✅ MAIN CONTAINER — NOW LIMITED */
+#root > div > div:nth-child(2) {
+  width: 40%;
+  max-width: 520px;      /* prevents over-stretching on large screens */
+  min-width: 380px;
+  margin: 30px auto;     /* center horizontally */
+  padding: 35px 40px;
+
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+}
+
+/* Header row */
+#root > div > div:nth-child(2) > div:first-child {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 28px;
+}
+
+/* Logo square */
+#root > div > div:nth-child(2) > div:first-child > div:first-child {
+  width: 40px;
+  height: 40px;
+  background-color: #2563eb;
+  border-radius: 6px;
+}
+
+/* Title */
+#root > div > div:nth-child(2) > div:first-child > div:last-child {
+  font-size: 24px;
+  font-weight: 600;
+  color: #1e293b;
+}
+
+/* Form */
+form {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+/* Labels */
+label {
+  margin-bottom: 6px;
+  font-size: 16px;
+  color: #334155;
+}
+
+/* Inputs now scale INSIDE the 40% box */
+input {
+  width: 100%;
+  padding: 11px;
+  margin-bottom: 18px;
+  font-size: 15px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+}
+
+/* Button */
+button {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #1d4ed8;
+}
+
+/* Links */
+a {
+  color: #2563eb;
+  text-decoration: none;
+  font-weight: 500;
+}
